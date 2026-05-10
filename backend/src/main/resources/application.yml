@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+pdf:
+  storage:
+    base-dir: upload/pdf
+    max-upload-mb: 100
